@@ -37,6 +37,9 @@ public class desafioninja2_batismo_java {
                 for (int i = 0; i < listaNinja.size(); i++) {
                     System.out.println(listaNinja.get(i));
                 }
+                if (listaNinja.isEmpty()){
+                    System.out.println("Não tem nenhum ninja cadastrado aqui.");
+                }
                 break;
 
             case 3:
