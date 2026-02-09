@@ -37,6 +37,7 @@ public class desafioninja2_batismo_java {
                 for (int i = 0; i < listaNinja.size(); i++) {
                     System.out.println(listaNinja.get(i));
                 }
+                //Quando for declarar um array que está feito em String, utilizar isEmpty
                 if (listaNinja.isEmpty()){
                     System.out.println("Não tem nenhum ninja cadastrado aqui.");
                 }
